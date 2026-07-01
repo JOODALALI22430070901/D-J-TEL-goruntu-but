@@ -1,6 +1,6 @@
 # DİJİTAL GÖRÜNTÜ ÇÖZÜMLEME DERSİ
 
-## Final Projesi Raporu
+## bütünleme Projesi Raporu
 
 ### **YOLOv8 Kullanılarak İş Güvenliği Ekipmanlarının Tespiti**
 
